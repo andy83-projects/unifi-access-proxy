@@ -2,6 +2,8 @@
 
 > **Software emulator and bridge for UniFi Access (UA-Hub)** to control third-party locks, doors, and gates via Home Assistant.
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-andy83-FFDD00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/andy83)
+
 ---
 
 ## Overview
